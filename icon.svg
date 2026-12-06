@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#011627"/>
+      <stop offset="1" stop-color="#0b253a"/>
+    </linearGradient>
+    <linearGradient id="iris" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a2bffc"/>
+      <stop offset="1" stop-color="#82aaff"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="6" y="6" width="244" height="244" rx="54" fill="url(#bg)" stroke="#5f7e97" stroke-width="3"/>
+
+  <!-- night sky -->
+  <circle cx="208" cy="50" r="16" fill="#ecc48d" opacity=".95"/>
+  <circle cx="198" cy="44" r="14" fill="#0b253a"/>
+  <circle cx="44" cy="54" r="2.5" fill="#c792ea" opacity=".9"/>
+  <circle cx="68" cy="36" r="1.8" fill="#7fdbca" opacity=".9"/>
+  <circle cx="224" cy="92" r="2" fill="#82aaff" opacity=".9"/>
+  <circle cx="34" cy="98" r="1.6" fill="#ecc48d" opacity=".8"/>
+
+  <!-- ears -->
+  <path d="M62 88 L56 48 L96 68 Z" fill="#0b253a" stroke="#5f7e97" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M194 88 L200 48 L160 68 Z" fill="#0b253a" stroke="#5f7e97" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- head -->
+  <path d="M128 56 C172 56 202 88 202 130 C202 178 170 212 128 212 C86 212 54 178 54 130 C54 88 84 56 128 56 Z"
+        fill="#0b253a" stroke="#5f7e97" stroke-width="4"/>
+
+  <!-- facial discs -->
+  <circle cx="96" cy="128" r="37" fill="#d6deeb"/>
+  <circle cx="160" cy="128" r="37" fill="#d6deeb"/>
+  <circle cx="96" cy="128" r="27" fill="url(#iris)" filter="url(#glow)"/>
+  <circle cx="160" cy="128" r="27" fill="url(#iris)" filter="url(#glow)"/>
+  <circle cx="96" cy="128" r="12" fill="#011627"/>
+  <circle cx="160" cy="128" r="12" fill="#011627"/>
+  <circle cx="101" cy="122" r="4" fill="#ffffff"/>
+  <circle cx="165" cy="122" r="4" fill="#ffffff"/>
+
+  <!-- beak -->
+  <path d="M128 142 L141 160 L128 178 L115 160 Z" fill="#ecc48d" stroke="#f78c6c" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- feathers -->
+  <path d="M100 190 Q128 201 156 190" fill="none" stroke="#c792ea" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+  <path d="M110 201 Q128 209 146 201" fill="none" stroke="#7fdbca" stroke-width="3.5" stroke-linecap="round" opacity=".8"/>
+</svg>

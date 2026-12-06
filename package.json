@@ -1,0 +1,54 @@
+{
+  "name": "nightowl-opencode",
+  "displayName": "Night Owl (opencode)",
+  "description": "Night Owl for VS Code, matched to the opencode nightowl theme palette and syntax roles.",
+  "version": "1.0.0",
+  "publisher": "maboch",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "night owl",
+    "nightowl",
+    "opencode",
+    "dark theme",
+    "theme",
+    "color theme"
+  ],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#011627",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maboch/vscode-nightowl"
+  },
+  "bugs": {
+    "url": "https://github.com/maboch/vscode-nightowl/issues"
+  },
+  "homepage": "https://github.com/maboch/vscode-nightowl#readme",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Night Owl (opencode)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nightowl-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "validate": "node scripts/validate-theme.mjs",
+    "package": "vsce package",
+    "package:out": "vsce package --out nightowl-opencode.vsix",
+    "publish": "vsce publish",
+    "vscode:prepublish": "npm run validate"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1"
+  }
+}

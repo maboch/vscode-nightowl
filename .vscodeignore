@@ -1,0 +1,10 @@
+.github/**
+.vscode/**
+.gitignore
+.editorconfig
+node_modules/**
+package-lock.json
+scripts/**
+screenshots/**
+*.vsix
+icon.svg
