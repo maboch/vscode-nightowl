@@ -2,7 +2,7 @@
   "name": "nightowl-opencode",
   "displayName": "Night Owl (opencode)",
   "description": "Night Owl for VS Code, matched to the opencode nightowl theme palette and syntax roles.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "maboch",
   "license": "MIT",
   "engines": {

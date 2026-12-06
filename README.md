@@ -36,7 +36,7 @@ keywords, warm yellow strings — and maps the main syntax roles the same way op
 2. Install it from the command line:
 
    ```bash
-   code --install-extension nightowl-opencode-1.0.0.vsix
+   code --install-extension nightowl-opencode-*.vsix
    ```
 
    Or open VS Code → **Extensions** → `...` → **Install from VSIX...**.
@@ -52,7 +52,7 @@ git clone https://github.com/maboch/vscode-nightowl.git
 cd vscode-nightowl
 npm install
 npm run package
-code --install-extension nightowl-opencode-1.0.0.vsix
+code --install-extension nightowl-opencode-*.vsix
 ```
 
 `npm run package:out` produces `nightowl-opencode.vsix` without the version in the filename.
@@ -139,7 +139,7 @@ i `#7fdbca` — bez niespodzianek przy przełączaniu między edytorem a opencod
 Instalacja z pliku VSIX:
 
 ```bash
-code --install-extension nightowl-opencode-1.0.0.vsix
+code --install-extension nightowl-opencode-*.vsix
 ```
 
 Następnie **Ctrl/Cmd+K, Ctrl/Cmd+T** → **Night Owl (opencode)**. Plik VSIX pobierzesz z sekcji

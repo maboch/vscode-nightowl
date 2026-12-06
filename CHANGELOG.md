@@ -2,6 +2,10 @@
 
 All notable changes to this extension are documented here.
 
+## 1.0.1
+
+- Include the README preview image in the packaged VSIX.
+
 ## 1.0.0
 
 - Initial release.
